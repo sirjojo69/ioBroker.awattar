@@ -1,10 +1,10 @@
 # Configuration for iobroker-bot-orga/action-automerge-dependabot
 # See: https://github.com/iobroker-bot-orga/action-automerge-dependabot
 
-# Merge patch updates for production dependencies
+# Merge patch and minor updates for production dependencies
 - match:
     dependency_type: production
-    update_type: "semver:patch"
+    update_type: "semver:minor"
 
 # Merge patch and minor updates for development dependencies
 - match:
